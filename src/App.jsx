@@ -152,7 +152,6 @@ export default function App() {
           <SectionTitle title="Projects" subtitle="Impactful ideas turned into prototypes and products" />
           <div className="grid md:grid-cols-2 gap-8">
             <div className="card p-6">
-              <img src="/assets/dilse.png" alt="Dilse project" loading="lazy" className="rounded-xl mb-4 aspect-[16/9] object-cover bg-slate-100"/>
               <h3 className="text-xl font-semibold" style={{fontFamily:"var(--font-heading)"}}>Dilse — Marketplace for Differently-Abled Artisans</h3>
               <p className="mt-2 text-slate-700" style={{fontFamily:"var(--font-body)"}}>
                 An online platform to help differently-abled artisans sell handcrafted items and connect with community.
@@ -167,7 +166,6 @@ export default function App() {
             </div>
 
             <div className="card p-6">
-              <img src="/assets/lotus.png" alt="Lotus Public Toilet" loading="lazy" className="rounded-xl mb-4 aspect-[16/9] object-cover bg-slate-100"/>
               <h3 className="text-xl font-semibold" style={{fontFamily:"var(--font-heading)"}}>Lotus Public Toilet — Sustainable Design</h3>
               <p className="mt-2 text-slate-700" style={{fontFamily:"var(--font-body)"}}>
                 A lotus-shaped public toilet concept focused on hygiene, aesthetics, and accessibility. Powered by satellite-linked solar energy for sustainability.
@@ -248,7 +246,7 @@ export default function App() {
       <section id="poetry" className="py-20 bg-gradient-to-b from-purple-600 to-orange-500 text-white">
         <div className="max-w-6xl mx-auto px-4">
           <SectionTitle title="Poetry & Writing" subtitle="Words for empowerment and self-expression" />
-          <div className="card p-7 bg-white/10 border-white/20 text-white">
+          <div className="card p-7 bg-white/10 border-white/20 text-black">
             <ul className="list-disc pl-5 space-y-2" style={{fontFamily:"var(--font-body)"}}>
               <li>Upcoming Author — first poetry book <em>(Title TBA)</em>.</li>
               <li>Poetry Competition — Winner.</li>
